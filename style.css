@@ -1,0 +1,22 @@
+/* style.css */
+* { box-sizing: border-box; margin:0; padding:0; }
+body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+header { background: #ff5722; color: white; padding: 2rem; text-align: center; }
+header h1 { margin-bottom: 0.5rem; }
+.main { padding: 1rem; }
+.grid-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(240px,1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+.produto-card { border: 1px solid #ddd; padding: 1rem; border-radius: 5px; text-align: center; }
+.produto-card img { max-width:100%; height:auto; border-radius: 5px; }
+.produto-card h2 { font-size: 1.1rem; margin: 0.5rem 0; }
+.btn-afiliado {
+  display: inline-block; margin-top: 0.5rem;
+  background: #28a745; color: white; padding: 0.6rem 1rem;
+  text-decoration: none; border-radius: 4px;
+}
+.btn-afiliado:hover { background: #218838; }
+footer { background: #f4f4f4; text-align:center; padding: 1rem; margin-top: 2rem; font-size: 0.9rem; }
